@@ -17,8 +17,5 @@ MEGALINTER_VERSION: beta
 # websites) is repeated here. Every other entry is legacy debt
 DISABLE_ERRORS_LINTERS:
   - SPELL_LYCHEE
-  - DOCKERFILE_HADOLINT # legacy debt, remove when fixed
-  - REPOSITORY_CHECKOV # legacy debt, remove when fixed
-  - REPOSITORY_TRIVY # legacy debt, remove when fixed
   - SPELL_CSPELL # legacy debt, remove when fixed
   - SQL_SQLFLUFF # legacy debt, remove when fixed
