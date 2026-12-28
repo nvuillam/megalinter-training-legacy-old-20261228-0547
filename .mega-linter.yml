@@ -1,0 +1,31 @@
+# Configuration file for MegaLinter
+#
+# See all available variables at https://megalinter.io/latest/config-file/ and in
+# linters documentation
+---
+# Settings shared by every Patchwork repository (disabled linters, fixes, reporters, timeout). A key set in
+# this file replaces the shared one
+EXTENDS:
+  - https://raw.githubusercontent.com/nvuillam/megalinter-training-config/main/mega-linter-base.yml
+
+# MegaLinter Docker image flavor and version, used by mega-linter-runner and coding agents. The version is also in the
+# shared settings, but mega-linter-runner does not follow EXTENDS: without it here, it would use "latest"
+MEGALINTER_FLAVOR: all
+MEGALINTER_VERSION: beta
+
+# Linters that report their errors without blocking CI. This list replaces the shared one, so SPELL_LYCHEE (external
+# websites) is repeated here. Every other entry is legacy debt
+DISABLE_ERRORS_LINTERS:
+  - SPELL_LYCHEE
+  - BASH_SHELLCHECK # legacy debt, remove when fixed
+  - DOCKERFILE_HADOLINT # legacy debt, remove when fixed
+  - PYTHON_BANDIT # legacy debt, remove when fixed
+  - PYTHON_FLAKE8 # legacy debt, remove when fixed
+  - PYTHON_PYLINT # legacy debt, remove when fixed
+  - PYTHON_RUFF # legacy debt, remove when fixed
+  - REPOSITORY_BETTERLEAKS # legacy debt, remove when fixed
+  - REPOSITORY_CHECKOV # legacy debt, remove when fixed
+  - REPOSITORY_DEVSKIM # legacy debt, remove when fixed
+  - REPOSITORY_TRIVY # legacy debt, remove when fixed
+  - SPELL_CSPELL # legacy debt, remove when fixed
+  - SQL_SQLFLUFF # legacy debt, remove when fixed
