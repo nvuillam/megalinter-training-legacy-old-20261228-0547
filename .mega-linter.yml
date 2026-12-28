@@ -18,4 +18,3 @@ MEGALINTER_VERSION: beta
 DISABLE_ERRORS_LINTERS:
   - SPELL_LYCHEE
   - SPELL_CSPELL # legacy debt, remove when fixed
-  - SQL_SQLFLUFF # legacy debt, remove when fixed

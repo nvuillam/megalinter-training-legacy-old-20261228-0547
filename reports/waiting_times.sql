@@ -1,7 +1,15 @@
-select repo, avg(hours) as average_hours, MAX(hours) as worst
+select
+    repo,
+    avg(hours) as average_hours,
+    max(hours) as worst
 from waiting_times
-WHERE day > current_date - 30
+where day > current_date - 30
 group by repo
-order by 2 desc;
+order by average_hours desc;
 
-SELECT * from waiting_times where repo = 'octo/demo';
+select
+    repo,
+    day,
+    hours
+from waiting_times
+where repo = 'octo/demo';
