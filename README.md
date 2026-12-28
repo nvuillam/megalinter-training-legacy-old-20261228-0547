@@ -16,7 +16,7 @@ It was written years before Patchwork and nobody wants to rewrite it. Patchwork 
 
 ## Check your code before you commit
 
-A [MegaLinter](https://megalinter.io/latest/install-native/) git hook checks
+A [MegaLinter](https://megalinter.io/beta/install-native/) git hook checks
 your code on this machine, without Docker. You need Node.js and
 [uv](https://docs.astral.sh/uv/), and Git Bash on Windows.
 
