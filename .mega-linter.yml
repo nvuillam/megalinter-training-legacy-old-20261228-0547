@@ -23,7 +23,6 @@ DISABLE_ERRORS_LINTERS:
   - PYTHON_FLAKE8 # legacy debt, remove when fixed
   - PYTHON_PYLINT # legacy debt, remove when fixed
   - PYTHON_RUFF # legacy debt, remove when fixed
-  - REPOSITORY_BETTERLEAKS # legacy debt, remove when fixed
   - REPOSITORY_CHECKOV # legacy debt, remove when fixed
   - REPOSITORY_DEVSKIM # legacy debt, remove when fixed
   - REPOSITORY_TRIVY # legacy debt, remove when fixed
