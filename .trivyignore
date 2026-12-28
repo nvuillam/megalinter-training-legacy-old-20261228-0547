@@ -1,0 +1,4 @@
+# Dockerfile: cron -f has to run as root
+DS-0002
+# Dockerfile: a cron container has no service for a health check to query
+DS-0026
