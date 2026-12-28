@@ -1,7 +1,8 @@
 #!/bin/sh
 LOGS=$1
-for f in $(ls $LOGS/*.log)
+for f in "$LOGS"/*.log
 do
-    gzip $f
+    [ -e "$f" ] || continue
+    gzip "$f"
 done
-echo Rotated logs in $LOGS
+echo "Rotated logs in $LOGS"

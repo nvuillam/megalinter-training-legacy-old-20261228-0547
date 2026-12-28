@@ -17,7 +17,6 @@ MEGALINTER_VERSION: beta
 # websites) is repeated here. Every other entry is legacy debt
 DISABLE_ERRORS_LINTERS:
   - SPELL_LYCHEE
-  - BASH_SHELLCHECK # legacy debt, remove when fixed
   - DOCKERFILE_HADOLINT # legacy debt, remove when fixed
   - PYTHON_BANDIT # legacy debt, remove when fixed
   - PYTHON_FLAKE8 # legacy debt, remove when fixed
