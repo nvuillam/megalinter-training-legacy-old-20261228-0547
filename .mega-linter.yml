@@ -19,9 +19,6 @@ DISABLE_ERRORS_LINTERS:
   - SPELL_LYCHEE
   - DOCKERFILE_HADOLINT # legacy debt, remove when fixed
   - PYTHON_BANDIT # legacy debt, remove when fixed
-  - PYTHON_FLAKE8 # legacy debt, remove when fixed
-  - PYTHON_PYLINT # legacy debt, remove when fixed
-  - PYTHON_RUFF # legacy debt, remove when fixed
   - REPOSITORY_CHECKOV # legacy debt, remove when fixed
   - REPOSITORY_DEVSKIM # legacy debt, remove when fixed
   - REPOSITORY_TRIVY # legacy debt, remove when fixed
