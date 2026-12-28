@@ -18,9 +18,7 @@ MEGALINTER_VERSION: beta
 DISABLE_ERRORS_LINTERS:
   - SPELL_LYCHEE
   - DOCKERFILE_HADOLINT # legacy debt, remove when fixed
-  - PYTHON_BANDIT # legacy debt, remove when fixed
   - REPOSITORY_CHECKOV # legacy debt, remove when fixed
-  - REPOSITORY_DEVSKIM # legacy debt, remove when fixed
   - REPOSITORY_TRIVY # legacy debt, remove when fixed
   - SPELL_CSPELL # legacy debt, remove when fixed
   - SQL_SQLFLUFF # legacy debt, remove when fixed

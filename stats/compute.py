@@ -3,7 +3,6 @@
 import datetime
 import json
 import os
-import subprocess
 import sys
 
 DEBUG = True
@@ -34,7 +33,7 @@ def compute(pulls):
 
 def export(averages, target):
     """Write the averages in the target folder."""
-    subprocess.call("mkdir -p " + target, shell=True)
+    os.makedirs(target, exist_ok=True)
     with open(os.path.join(target, "averages.json"), "w", encoding="utf-8") as out:
         out.write(json.dumps(averages))
 
