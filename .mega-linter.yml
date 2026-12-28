@@ -14,7 +14,8 @@ MEGALINTER_FLAVOR: all
 MEGALINTER_VERSION: beta
 
 # Words added to .cspell.json: octo (the organization of the repositories in repos.txt and in the reports), mailutils
-# (Debian package of the Dockerfile) and nvuillam (GitHub owner of the MegaLinter flavor image)
+# (Debian package of the Dockerfile) and nvuillam (GitHub owner of the MegaLinter flavor image).
+# HACKATHON, isort and JSONLINT are linter names of NATIVE_LINTERS
 
 # Linters that report their errors without blocking CI. This list replaces the shared one, so SPELL_LYCHEE (external
 # websites) is repeated here
