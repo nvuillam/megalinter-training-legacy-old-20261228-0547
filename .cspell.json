@@ -14,7 +14,10 @@
   "words": [
     "artipacked",
     "DEVSKIM",
+    "HACKATHON",
+    "isort",
     "jscpd",
+    "JSONLINT",
     "mailutils",
     "megalinter",
     "nocasematch",
